@@ -1,0 +1,216 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>هدية خاصة من امجد</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <meta property="og:title" content="هدية خاصة لك">
+  <meta property="og:description" content="افتح الرابط واكتشف رسالتك التفاعلية.">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- المرحلة الأولى: الهدية -->
+  <section id="screen-gift" class="screen active">
+
+    <div class="gift-card">
+
+      <div class="gift-content-preview">
+        <h1 class="title-font">رسالة لك</h1>
+        <p>أُعدّت هذه البطاقة بكل محبة وامتنان لأمي العزيزة</p>
+      </div>
+
+      <div class="ribbon" id="ribbon" title="انقر أو اسحب للأسفل">
+        <div class="ribbon-bow">🎀</div>
+        <span class="ribbon-hint">اسحب الشريط للأسفل أو انقر هنا</span>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- المرحلة الثانية: بستان الامتنان -->
+  <section id="screen-garden" class="screen">
+
+    <div class="container">
+
+      <h2 class="title-font">بستان الامتنان</h2>
+
+      <p class="subtitle">المس كل زهرة لتقرأ رسالة شكر</p>
+
+      <div class="counter">
+        البطاقات المفتوحة:
+        <span id="opened-count">0</span> / 4
+      </div>
+
+      <div class="flowers-grid">
+
+        <button class="flower-card" data-msg="شكراً لوجودك الدائم، فوجودك يضيف للدنيا طمأنينة وسعادة.">
+          <span class="emoji">🌸</span>
+          <span class="label">زهرة الوفاء</span>
+        </button>
+
+        <button class="flower-card" data-msg="شكراً على كل دعوة صالحة وكلمة طيبة تداوي القلب.">
+          <span class="emoji">🌺</span>
+          <span class="label">زهرة العطاء</span>
+        </button>
+
+        <button class="flower-card" data-msg="شكراً لصبرك وحكمتك في كل المواقف التي احتجتك فيها.">
+          <span class="emoji">🌼</span>
+          <span class="label">زهرة الصبر</span>
+        </button>
+
+        <button class="flower-card" data-msg="شكراً لأنك تزرع الابتسامة دون أن تنتظر مقابلاً.">
+          <span class="emoji">🌷</span>
+          <span class="label">زهرة البهجة</span>
+        </button>
+
+      </div>
+
+      <div id="flower-message-box" class="message-toast hidden"></div>
+
+      <button id="to-meter-btn" class="btn-primary hidden">
+        التالي: مقياس المحبة ←
+      </button>
+
+    </div>
+
+  </section>
+
+
+  <!-- المرحلة الثالثة: مقياس المحبة -->
+  <section id="screen-meter" class="screen">
+
+    <div class="container">
+
+      <h2 class="title-font">مقياس المحبة</h2>
+
+      <p class="subtitle">كم تتوقع مقدار محبتنا وتقديرنا لك؟</p>
+
+      <div class="meter-wrapper">
+
+        <div class="meter-circle">
+          <span id="meter-value">50%</span>
+        </div>
+
+        <input type="range" id="love-slider" min="0" max="100" value="50">
+
+        <p id="meter-comment" class="meter-comment">
+          نصف الطريق... لكن الحقيقة أكبر بكثير!
+        </p>
+
+      </div>
+
+      <button id="to-letter-btn" class="btn-primary">
+        اقرأ رسالتك الخاصة ←
+      </button>
+
+    </div>
+
+  </section>
+
+
+  <!-- المرحلة الرابعة: الرسالة -->
+  <section id="screen-letter" class="screen">
+
+    <div class="container">
+
+      <h2 class="title-font">رسالة من القلب</h2>
+
+      <button id="reveal-letter-btn" class="btn-gold">
+        إظهار الرسالة ✨
+      </button>
+
+      <div id="letter-paper" class="letter-paper hidden">
+
+        <p>
+          إلى من يستحق كل التقدير والمحبة،
+
+          <br><br>
+
+          قد تعجز الكلمات أحياناً عن وصف ما في القلب،
+          لكننا أردنا بهذه الهدية البسيطة أن نخبرك أنك
+          نعمة حقيقية في حياتنا، وأن أثر وجودك لا يُنسى.
+
+          <br><br>
+
+          دمتَ بخير وسعادة دائمة، وحفظك الله أينما كنت.
+        </p>
+
+        <div class="signature">
+          بكل حب وامتنان من امجد
+        </div>
+
+      </div>
+
+      <button id="to-finale-btn" class="btn-primary hidden">
+        المسك الختامي ←
+      </button>
+
+    </div>
+
+  </section>
+
+
+  <!-- المرحلة الخامسة: الختام -->
+  <section id="screen-finale" class="screen">
+
+    <div class="container">
+
+      <h2 class="title-font">المسك الختامي</h2>
+
+      <p class="subtitle">دعاء لك من القلب</p>
+
+      <div class="duas-box">
+
+        <p id="dua-text">
+          اللهم ارزق أمي طمأنينة القلب، وسعة الرزق، ودوام العافية.
+        </p>
+
+        <button id="next-dua-btn" class="btn-outline">
+          دعاء آخر 🤲
+        </button>
+
+      </div>
+
+      <!-- التحكم بالصوت -->
+      <div class="audio-player">
+
+        <button id="audio-toggle-btn" class="btn-gold">
+          ▶ تشغيل الأنشودة
+        </button>
+
+        <span id="audio-status" class="audio-status">
+          الأنشودة تعمل في الخلفية
+        </span>
+
+      </div>
+
+      <button id="restart-btn" class="btn-link">
+        إعادة فتح الهدية
+        من امجد ↺
+      </button>
+
+    </div>
+
+  </section>
+
+
+  <!-- مشغل الصوت الرئيسي خارج الشاشات -->
+  <audio id="bg-audio" preload="auto" loop>
+    <source src="nasheed.mp3" type="audio/mpeg">
+  </audio>
+
+</body>
+</html>
